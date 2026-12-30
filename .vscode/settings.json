@@ -1,0 +1,13 @@
+{
+  "cucumber.features": ["features/**/*.feature"],
+  "cucumber.glue": ["features/**/*.py"],
+  "editor.semanticTokenColorCustomizations": {
+    "enabled": true,
+    "rules": {
+      "variable:cucumber": "#4EC94E",
+      "parameter:cucumber": "#4EC94E",
+      "string:cucumber": "#C586C0",
+      "property:cucumber": "#C586C0"
+    }
+  }
+}
